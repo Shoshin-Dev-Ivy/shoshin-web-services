@@ -56,7 +56,7 @@
                 </div>
                 <div class="nav-fix scroll flex flex-col justify-center md:flex-row pb-4 lg:flex justify-items-normal lg:w-full">
                         <p class="flex mx-auto md:mx-0 md:mr-6 text-sky-700 dark:text-white">
-                        <Icon name="lucide:copyright" class="mr-2 -my-0"/>{{ $t("2026") }} - {{ $t("Shoshin") }} {{ $t("Web") }}  {{ $t("Services") }}
+                        <Icon name="lucide:copyright" class="mr-2 -my-0"/>{{ $t("2027") }} - {{ $t("Shoshin") }} {{ $t("Web") }}  {{ $t("Services") }}
                         </p>
                         <p class="flex mx-auto md:mx-0 text-sky-700 dark:text-white">{{ $t("Droits") }}</p>
                 </div>

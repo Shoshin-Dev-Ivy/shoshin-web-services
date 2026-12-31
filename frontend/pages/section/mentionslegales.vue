@@ -4,12 +4,13 @@
     <h1 class="flex justify-center text-2xl text-sky-700 my-4 dark:text-white 2xl:ml-50"> {{ $t("Mentions") }}</h1>
     <ul>
       <li class="flex justify-center mt-4 mb-2">{{ $t("Shoshin") }} {{ $t("Web") }}  {{ $t("Services") }}</li>
-      <li class="flex justify-center my-2">{{ $t("PierreTinard") }} (EI)</li>
+      <li class="flex justify-center my-2">{{ $t("PierreTinard") }} </li>
       <li class="flex justify-center my-2">{{ $t("Adresse") }}</li>
       <li class="flex justify-center my-2">Projet Kumquat</li>
       <li class="flex justify-center my-2">5 Bd Omer Sarraut</li>
       <li class="flex justify-center my-2">11000 Carcassonne</li>
-      <li class="flex justify-center my-2">SIRET: 97809809300013</li>
+      <li class="flex justify-center my-2">{{ $t("Immat1") }}</li>
+      <li class="flex justify-center my-2">{{ $t("Immat2") }}</li>
       <li class="flex justify-center my-2">shoshinwebservices@gmail.com</li>
       <li class="flex justify-center my-2">Tél: (+33) 6 89 27 69 54</li>
     </ul>
